@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Antalya'nin en populer 5 turistik noktasini kesfetmek isteyen yerli turistler icin hazirlanmis modern gezi rehberi.">
+  <title>Antalya'nın En Popüler 5 Turistik Noktası</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Loading Screen: brief branded intro shown before the page becomes scrollable. -->
+  <div class="loader" id="loader" aria-label="Sayfa yükleniyor">
+    <div class="loader-mark" aria-hidden="true">
+      <span class="sun-core"></span>
+      <span class="wave-line wave-one"></span>
+      <span class="wave-line wave-two"></span>
+    </div>
+    <p>Antalya keşfe hazırlanıyor</p>
+  </div>
+
+  <!-- Sticky Navigation: transparent over the hero, glass background after scrolling. -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar" aria-label="Ana navigasyon">
+      <a class="brand" href="#hero" aria-label="Antalya ana sayfa">
+        <span class="brand-icon">A</span>
+        <span>Antalya</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#attractions">Rotalar</a></li>
+        <li><a href="#statistics">Rakamlar</a></li>
+        <li><a href="#gallery">Galeri</a></li>
+        <li><a href="#testimonials">Yorumlar</a></li>
+        <li><a href="#faq">SSS</a></li>
+        <li><a href="#contact">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section: image-led first viewport with subtle motion and dark overlay. -->
+    <section class="hero" id="hero" aria-label="Antalya tanıtım alanı">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="section-kicker">Akdeniz'in zarif rotası</p>
+        <h1>Antalya'nın En Popüler 5 Turistik Noktası</h1>
+        <p>Antalya'nın eşsiz güzelliklerini keşfetmeye hazır olun.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#attractions">Keşfetmeye Başla</a>
+          <a class="ghost-button" href="#gallery">Fotoğrafları Gör</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#attractions" aria-label="Rotalara ilerle">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="intro-band" aria-label="Kisa tanitim">
+      <div class="intro-grid">
+        <p class="section-kicker reveal">Hafta sonu kaçamağından uzun tatile</p>
+        <h2 class="reveal">Tarihi sokaklar, sahiller, antik sahneler ve doğa harikaları aynı rotada.</h2>
+        <p class="reveal">Bu rehber, Antalya'yı ilk kez keşfedenlerden favori noktalarına yeniden dönmek isteyenlere kadar herkes için seçilmiş durakları zarif ve pratik bir akışta sunar.</p>
+      </div>
+    </section>
+
+    <!-- Attractions Section: five highlighted destinations with facts and calls to action. -->
+    <section class="section attractions" id="attractions">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Öne çıkan duraklar</p>
+        <h2>Antalya'nın en sevilen rotaları</h2>
+      </div>
+
+      <div class="attraction-grid">
+        <article class="attraction-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1599571234909-29ed5d1321d6?auto=format&fit=crop&w=1200&q=80" alt="Kaleiçi'nin tarihi sokakları" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Tarih</span>
+            <h3>Kaleiçi</h3>
+            <p>Antalya'nın tarihi dokusunu yansıtan büyüleyici eski şehir bölgesi.</p>
+            <ul>
+              <li>Hadrian Kapısı'na yürüme mesafesinde</li>
+              <li>Butik oteller ve taş sokaklar</li>
+            </ul>
+            <a class="text-button" href="#contact">Detayları İncele</a>
+          </div>
+        </article>
+
+        <article class="attraction-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1620220763077-937b7a485182?auto=format&fit=crop&w=1200&q=80" alt="Düden Şelalesi manzarası" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Doğa</span>
+            <h3>Düden Şelalesi</h3>
+            <p>Doğanın huzur veren sesiyle büyüleyen eşsiz bir şelale.</p>
+            <ul>
+              <li>Aşağı Düden denize dökülür</li>
+              <li>Fotoğraf için en etkileyici noktalardan biri</li>
+            </ul>
+            <a class="text-button" href="#contact">Detayları İncele</a>
+          </div>
+        </article>
+
+        <article class="attraction-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1598797946918-4f3b8064f5f2?auto=format&fit=crop&w=1200&q=80" alt="Konyaaltı Plajı ve Akdeniz kıyısı" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Sahil</span>
+            <h3>Konyaaltı Plajı</h3>
+            <p>Antalya'nın en popüler sahillerinden biri.</p>
+            <ul>
+              <li>Uzun sahil yürüyüşleri için ideal</li>
+              <li>Beydağları manzarası eşlik eder</li>
+            </ul>
+            <a class="text-button" href="#contact">Detayları İncele</a>
+          </div>
+        </article>
+
+        <article class="attraction-card reveal">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1605713288610-00c1c630ca1f?auto=format&fit=crop&w=1200&q=80" alt="Aspendos Antik Tiyatrosu" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Antik kent</span>
+            <h3>Aspendos Antik Tiyatrosu</h3>
+            <p>Dünyanın en iyi korunmuş antik tiyatrolarından biri.</p>
+            <ul>
+              <li>Akustiğiyle ünlü tarihi sahne</li>
+              <li>Kültür gezileri için güçlü bir durak</li>
+            </ul>
+            <a class="text-button" href="#contact">Detayları İncele</a>
+          </div>
+        </article>
+
+        <article class="attraction-card reveal wide-card">
+          <div class="card-image">
+            <img src="https://images.unsplash.com/photo-1586861256632-52a92322a5c4?auto=format&fit=crop&w=1400&q=80" alt="Olympos ve Çıralı sahilinde gün batımı" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="card-tag">Mavi ve yeşil</span>
+            <h3>Olympos ve Çıralı</h3>
+            <p>Tarih ve doğanın iç içe geçtiği benzersiz bir bölge.</p>
+            <ul>
+              <li>Likya atmosferi ve sakin koylar</li>
+              <li>Yanartaş rotasıyla unutulmaz akşamlar</li>
+            </ul>
+            <a class="text-button" href="#contact">Detayları İncele</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Statistics Section: counters animate when this panel enters the viewport. -->
+    <section class="stats-section" id="statistics">
+      <div class="stats-panel reveal">
+        <div>
+          <p class="section-kicker">Antalya etkisi</p>
+          <h2>Her mevsim canlı kalan bir Akdeniz klasiği.</h2>
+        </div>
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number" data-target="16">0</span>
+            <span class="stat-label">milyon yıllık ziyaretçi</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="640">0</span>
+            <span class="stat-label">km kıyı şeridi</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number" data-target="300">0</span>
+            <span class="stat-label">güneşli gün ortalaması</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo Gallery: masonry-style grid with lightbox support. -->
+    <section class="section gallery-section" id="gallery">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Fotoğraf galerisi</p>
+        <h2>Antalya'nın ışığını yakından görün</h2>
+      </div>
+      <div class="gallery-grid">
+        <button class="gallery-item tall reveal" type="button" data-image="https://images.unsplash.com/photo-1599571234909-29ed5d1321d6?auto=format&fit=crop&w=1600&q=85" data-title="Kaleiçi sokakları">
+          <img src="https://images.unsplash.com/photo-1599571234909-29ed5d1321d6?auto=format&fit=crop&w=900&q=80" alt="Kaleiçi sokakları" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1620220763077-937b7a485182?auto=format&fit=crop&w=1600&q=85" data-title="Düden Şelalesi">
+          <img src="https://images.unsplash.com/photo-1620220763077-937b7a485182?auto=format&fit=crop&w=900&q=80" alt="Düden Şelalesi" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1598797946918-4f3b8064f5f2?auto=format&fit=crop&w=1600&q=85" data-title="Konyaaltı sahili">
+          <img src="https://images.unsplash.com/photo-1598797946918-4f3b8064f5f2?auto=format&fit=crop&w=900&q=80" alt="Konyaaltı sahili" loading="lazy">
+        </button>
+        <button class="gallery-item wide reveal" type="button" data-image="https://images.unsplash.com/photo-1605713288610-00c1c630ca1f?auto=format&fit=crop&w=1600&q=85" data-title="Aspendos atmosferi">
+          <img src="https://images.unsplash.com/photo-1605713288610-00c1c630ca1f?auto=format&fit=crop&w=1200&q=80" alt="Aspendos atmosferi" loading="lazy">
+        </button>
+        <button class="gallery-item reveal" type="button" data-image="https://images.unsplash.com/photo-1586861256632-52a92322a5c4?auto=format&fit=crop&w=1600&q=85" data-title="Olympos ve Çıralı">
+          <img src="https://images.unsplash.com/photo-1586861256632-52a92322a5c4?auto=format&fit=crop&w=900&q=80" alt="Olympos ve Çıralı" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <!-- Testimonials Section: fictional local visitor comments in an autoplay slider. -->
+    <section class="testimonials-section" id="testimonials">
+      <div class="testimonial-shell reveal">
+        <div class="section-heading compact">
+          <p class="section-kicker">Ziyaretçi notları</p>
+          <h2>Antalya'yı gezenlerin kısa yorumları</h2>
+        </div>
+        <div class="testimonial-slider" aria-live="polite">
+          <article class="testimonial active">
+            <p>"Kaleiçi'nde sabah yürüyüşü, akşam Konyaaltı'nda gün batımı... Kısa tatilden beklediğimizden fazlasını aldık."</p>
+            <span>Elif K. - Ankara</span>
+          </article>
+          <article class="testimonial">
+            <p>"Aspendos'un atmosferi çok etkileyiciydi. Tarih gezisini sahil keyfiyle birleştirmek harika oldu."</p>
+            <span>Burak T. - İzmir</span>
+          </article>
+          <article class="testimonial">
+            <p>"Düden Şelalesi'nde fotoğraf çekmek, Çıralı'da sakinleşmek ve akşamları yerel lezzetler denemek unutulmazdı."</p>
+            <span>Merve A. - İstanbul</span>
+          </article>
+        </div>
+        <div class="slider-dots" id="sliderDots" aria-label="Yorum secimi"></div>
+      </div>
+    </section>
+
+    <!-- FAQ Section: accessible accordion with smooth expand/collapse animation. -->
+    <section class="section faq-section" id="faq">
+      <div class="section-heading reveal">
+        <p class="section-kicker">Sıkça sorulan sorular</p>
+        <h2>Plan yapmadan önce bilmek isteyecekleriniz</h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            Antalya'yı gezmek için en uygun dönem hangisi?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>İlkbahar ve sonbahar, hem hava sıcaklığı hem de kalabalık dengesi açısından çok keyiflidir. Yaz ayları deniz tatili için idealdir.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            Bu 5 noktayı kaç günde gezebilirim?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Rahat bir akış için 3 ila 4 gün önerilir. Daha sakin plaj ve doğa molaları eklemek isterseniz süreyi uzatabilirsiniz.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            Aileler için uygun rotalar var mı?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Evet. Konyaaltı Plajı, Kaleiçi ve Düden Şelalesi aileler için kolay ulaşılabilir ve keyifli seçeneklerdir.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button" aria-expanded="false">
+            Araç kiralamak gerekli mi?
+            <span>+</span>
+          </button>
+          <div class="faq-answer">
+            <p>Merkezde toplu taşıma ve taksi seçenekleri yeterlidir. Aspendos, Olympos ve Çıralı için araç kiralamak geziyi daha esnek hale getirir.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section: static GitHub Pages-friendly form with local success feedback. -->
+    <section class="contact-section" id="contact">
+      <div class="contact-layout">
+        <div class="contact-copy reveal">
+          <p class="section-kicker">Rota isteyin</p>
+          <h2>Antalya tatilinize zarif bir başlangıç yapın.</h2>
+          <p>Kısa bir mesaj bırakın; Kaleiçi sokaklarından Çıralı akşamlarına kadar size uygun rota önerisi için ilham verelim.</p>
+          <div class="social-row" aria-label="Sosyal medya bağlantıları">
+            <a href="#" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="5"></rect>
+                <circle cx="12" cy="12" r="3.5"></circle>
+                <circle cx="17" cy="7" r="1"></circle>
+              </svg>
+            </a>
+            <a href="#" aria-label="X">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 5l14 14M19 5L5 19"></path>
+              </svg>
+            </a>
+            <a href="#" aria-label="YouTube">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3.5" y="6.5" width="17" height="11" rx="3"></rect>
+                <path d="M10.5 9.5v5l4.5-2.5z"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <label for="fullName">Ad Soyad</label>
+          <input id="fullName" name="fullName" type="text" autocomplete="name" required>
+
+          <label for="email">E-posta</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+
+          <label for="message">Mesaj</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button class="primary-button" type="submit">Mesaj Gönder</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Tüm Hakları Saklıdır. Onur Arda Özcan.</p>
+  </footer>
+
+  <!-- Lightbox and Back-to-Top controls are kept near the end for simple scripting. -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Galeri görseli">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Galeriyi kapat">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <p id="lightboxTitle"></p>
+  </div>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Yukarı çık">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
